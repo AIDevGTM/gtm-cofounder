@@ -52,6 +52,18 @@ Before you pick a venue, read "How comparable products launched" in `docs/gtm-co
 
 A launch is **one prepared moment** across the channels your ICP actually uses (named in `market-research.md` and chosen in `first-50-users`): HN, your own network, and the specific communities and newsletters your ICP reads, all on the same day, each tailored to the room and its self-promo rules. It is not the same copy blasted five places.
 
+## After launch day: check what the launch left behind
+
+Launch pages and directory listings stay up after the launch, and people find them later when they search for your name. Don't assume they link to you. A week after each one goes live, open it signed out and view the page source:
+
+1. **The page loads.** It isn't a 404, a "launching soon" page or a redirect to the site's homepage.
+2. **It has a plain `<a href>` to your domain.** A badge on your site doesn't prove there's a link on theirs.
+3. **Nothing limits that link.** Look for `nofollow`, `ugc` or `sponsored` in its `rel`, and for `noindex` in the page's robots meta tag or `X-Robots-Tag` header.
+
+*Example: in December 2026 the founder of RoboDebut checked the 49 directory pages its homepage badges pointed at. 27 had an ordinary link on a page without `noindex`, and 4 returned 404 ([method and results](https://robodebut.com/first-backlinks)).*
+
+Email the site once about a broken listing, then move on. A listing isn't a result. Signups are.
+
 ## Decision tree: are you ready to launch?
 
 ```
@@ -68,6 +80,7 @@ Can a stranger get to first value in < 1 hour from docs alone (the weekend test)
 - **Absent founder**: posting then leaving; the unanswered thread dies.
 - **Defensive replies**: arguing with critics. Thank them, concede the fair points, note what you'll fix.
 - **Astroturfing**: instant, permanent reputational damage.
+- **Counting listings as links**: some launch pages 404, and some never link to you. Check the page before you count it.
 - **Launching too early**: before the weekend test passes, a launch amplifies your weakest moment.
 
 ## Your next 30 minutes
@@ -76,6 +89,7 @@ Can a stranger get to first value in < 1 hour from docs alone (the weekend test)
 - [ ] Write the **first comment**: why · how · what's hard · how to try. This is the real work.
 - [ ] Confirm the weekend test passes (see `know-if-its-working`). If not, delay.
 - [ ] Pick the ONE day, block 4 hours to reply, and line up the 2-3 rooms your ICP is actually in, by name, from `market-research.md`.
+- [ ] Put a reminder one week after launch day to check every page the launch left behind.
 
 ---
 Built from real dev-tool GTM experience, with frameworks from Adam Frankl (*The Developer-Facing Startup*) and Jakub Czakon (*markepear.dev*).
